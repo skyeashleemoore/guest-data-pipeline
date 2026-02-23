@@ -15,15 +15,14 @@ print("PYTHON EXE:", sys.executable)
 DB_USER = os.environ.get("GUESTDB_USER")
 DB_PASS = os.environ.get("GUESTDB_PASS")
 DB_HOST = os.environ.get("GUESTDB_HOST", "localhost")
-DB_PORT = os.environ.get("GUESTDB_PORT", "5432")
-DB_NAME = os.environ.get("GUESTDB_NAME", "hoagland_guests")
+DB_PORT = os.environ.get("GUESTDB_PORT", "PORTNUM")
+DB_NAME = os.environ.get("GUESTDB_NAME", "DB_Name")
 
 if not DB_USER or not DB_PASS:
     raise ValueError("Missing GUESTDB_USER or GUESTDB_PASS environment variables.")
 
 DB_URL = (
-    f"postgresql+psycopg2://{DB_USER}:{quote_plus(DB_PASS)}@"
-    f"{DB_HOST}:{DB_PORT}/{DB_NAME}"
+    REDACTED*
 )
 
 OTA_PROXY_PATTERNS = [
