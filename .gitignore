@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+# Data files (do not commit)
+*.csv
+*.xlsx
+*.xls
+data/
+exports/
+
+# Secrets
+.env
+*.env
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Database dumps/backups
+*.sql.bak
+*.dump
+*.sqlite
+*.db
+Database Backup Command.txt
