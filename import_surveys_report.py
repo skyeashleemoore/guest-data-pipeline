@@ -10,13 +10,13 @@ from dateutil import parser as dateparser
 DB_USER = os.environ.get("GUESTDB_USER")
 DB_PASS = os.environ.get("GUESTDB_PASS")
 DB_HOST = os.environ.get("GUESTDB_HOST", "localhost")
-DB_PORT = os.environ.get("GUESTDB_PORT", "5432")
-DB_NAME = os.environ.get("GUESTDB_NAME", "hoagland_guests")
+DB_PORT = os.environ.get("GUESTDB_PORT", "PortNum")
+DB_NAME = os.environ.get("GUESTDB_NAME", "DB_NAME")
 
 if not DB_USER or not DB_PASS:
     raise ValueError("Missing GUESTDB_USER or GUESTDB_PASS env vars")
 
-DB_URL = f"postgresql+psycopg2://{DB_USER}:{quote_plus(DB_PASS)}@{DB_HOST}:{DB_PORT}/{DB_NAME}"
+DB_URL = REDACTED*
 engine = create_engine(DB_URL)
 
 # -------------------------
