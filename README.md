@@ -1,8 +1,8 @@
-\# Guest Data Pipeline
+# Guest Data Pipeline
 
 
 
-\## Overview
+## Overview
 
 
 
@@ -14,77 +14,77 @@ The goal is to reduce manual data handling and provide consistent, queryable dat
 
 
 
-\## Components
+## Components
 
 
 
-\- `import\_pms\_report.py`  
+- `import_pms_report.py`  
 
 &nbsp; Parses PMS arrival/departure reports and loads structured data into the database.
 
 
 
-\- `import\_surveys\_report.py`  
+- `import_surveys_report.py`  
 
 &nbsp; Processes guest survey exports and inserts normalized survey results.
 
 
 
-\- `reconcile\_surveys.py`  
+- `reconcile_surveys.py`  
 
 &nbsp; Matches survey responses to guest records and resolves discrepancies.
 
 
 
-\## Technologies Used
+## Technologies Used
 
 
 
-\- Python
+- Python
 
-\- SQL
+- SQL
 
-\- Relational database schema design
+- Relational database schema design
 
-\- CSV parsing and transformation
+- CSV parsing and transformation
 
-\- Basic ETL workflow design
-
-
-
-\## Data Flow
+- Basic ETL workflow design
 
 
 
-1\. CSV reports are exported from PMS and survey systems.
-
-2\. Python scripts validate and transform raw data.
-
-3\. Cleaned data is inserted into structured relational tables.
-
-4\. Reconciliation logic ensures survey responses align with guest records.
+## Data Flow
 
 
 
-\## Design Considerations
+1. CSV reports are exported from PMS and survey systems.
+
+2. Python scripts validate and transform raw data.
+
+3. Cleaned data is inserted into structured relational tables.
+
+4. Reconciliation logic ensures survey responses align with guest records.
 
 
 
-\- Data validation and transformation occur before database insertion.
-
-\- The system is designed for repeatable execution as new reports arrive.
+## Design Considerations
 
 
 
-\## Future Improvements
+- Data validation and transformation occur before database insertion.
+
+- The system is designed for repeatable execution as new reports arrive.
 
 
 
-\- Convert scripts into a scheduled job (cron or task scheduler)
+## Future Improvements
 
-\- Add logging and error handling framework
 
-\- Containerize the pipeline
 
-\- Add automated testing
+- Convert scripts into a scheduled job (cron or task scheduler)
+
+- Add logging and error handling framework
+
+- Containerize the pipeline
+
+- Add automated testing
 
